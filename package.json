@@ -11,8 +11,8 @@
     "url": "https://github.com/EducationLink/vue-tel-input.git"
   },
   "scripts": {
-    "dev": "poi",
-    "build": "poi build"
+    "dev": "node init && poi",
+    "build": "node init && poi build"
   },
   "files": [
     "dist/"
